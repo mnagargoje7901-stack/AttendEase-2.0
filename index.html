@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AttendEase 2.0 — GenAI Attendance & Risk Radar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🎓 AttendEase <span>2.0</span></div>
+    <a href="https://imaginary-smart-attend-path.base44.app" target="_blank" class="live-btn">Open Live App ↗</a>
+  </header>
+
+  <main class="container">
+    <section class="stats-grid">
+      <div class="card">
+        <h3>Campus Average</h3>
+        <p class="stat" id="campusAvg">81.4%</p>
+        <span class="badge safe">Above 75% Target</span>
+      </div>
+      <div class="card">
+        <h3>At-Risk Students</h3>
+        <p class="stat danger" id="riskCount">2</p>
+        <span class="badge warn">Action Required</span>
+      </div>
+      <div class="card">
+        <h3>AI Recovery Plans</h3>
+        <p class="stat">Active</p>
+        <span class="badge info">GenAI Enabled</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Student Attendance & AI Risk Radar</h2>
+        <button onclick="simulateQRCheckIn()" class="primary-btn">+ Simulate QR Check-In</button>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Roll No</th>
+            <th>Student Name</th>
+            <th>Attended / Total</th>
+            <th>Percentage</th>
+            <th>AI Recovery Plan</th>
+          </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
